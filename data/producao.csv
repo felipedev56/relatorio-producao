@@ -1,0 +1,421 @@
+data,turno,maquina,produto,pilhas,unidades_por_pilha,minutos_parada,motivo_parada
+01/06/2025,Manhã,1,Bombom,7,2500,27,Troca de ferramental
+01/06/2025,Manhã,2,Sadia Pizza,8,2500,44,Troca de ferramental
+01/06/2025,Manhã,3,Heineken,7,2500,24,Ajuste de máquina
+01/06/2025,Manhã,4,Ana Maria,8,2500,0,
+01/06/2025,Manhã,5,Bombom,10,2500,0,
+01/06/2025,Manhã,6,Oreo,8,2500,10,Troca de ferramental
+01/06/2025,Manhã,7,Hambúrguer,8,2500,31,Troca de ferramental
+01/06/2025,Manhã,8,Oreo,8,2500,0,
+01/06/2025,Manhã,9,Hambúrguer,8,2500,12,Ajuste de máquina
+01/06/2025,Manhã,10,Ana Maria,8,2500,0,
+01/06/2025,Manhã,11,Oreo,8,2500,0,
+01/06/2025,Manhã,12,Bombom,10,2500,0,
+01/06/2025,Manhã,13,Hambúrguer,9,2500,14,Troca de ferramental
+01/06/2025,Manhã,14,Hambúrguer,8,2500,0,
+01/06/2025,Manhã,15,Heineken,7,2500,33,Troca de ferramental
+01/06/2025,Manhã,16,Hambúrguer,8,2500,0,
+01/06/2025,Manhã,17,Bombom,10,2500,0,
+01/06/2025,Manhã,18,Ana Maria,8,2500,25,Troca de ferramental
+01/06/2025,Manhã,19,Oreo,9,2500,0,
+01/06/2025,Manhã,20,Bombom,10,2500,0,
+01/06/2025,Tarde,1,Bombom,9,2500,0,
+01/06/2025,Tarde,2,Heineken,8,2500,0,
+01/06/2025,Tarde,3,Hambúrguer,7,2500,23,Ajuste de máquina
+01/06/2025,Tarde,4,Sadia Pizza,10,2500,0,
+01/06/2025,Tarde,5,Bombom,7,2500,18,Troca de ferramental
+01/06/2025,Tarde,6,Bombom,10,2500,0,
+01/06/2025,Tarde,7,Ana Maria,9,2500,0,
+01/06/2025,Tarde,8,Sadia Pizza,10,2500,0,
+01/06/2025,Tarde,9,Heineken,6,2500,20,Ajuste de máquina
+01/06/2025,Tarde,10,Ana Maria,8,2500,0,
+01/06/2025,Tarde,11,Ana Maria,9,2500,0,
+01/06/2025,Tarde,12,Ana Maria,8,2500,0,
+01/06/2025,Tarde,13,Heineken,10,2500,0,
+01/06/2025,Tarde,14,Hambúrguer,10,2500,0,
+01/06/2025,Tarde,15,Hambúrguer,7,2500,10,Ajuste de máquina
+01/06/2025,Tarde,16,Ana Maria,8,2500,0,
+01/06/2025,Tarde,17,Heineken,9,2500,42,Ajuste de máquina
+01/06/2025,Tarde,18,Sadia Pizza,9,2500,0,
+01/06/2025,Tarde,19,Ana Maria,10,2500,0,
+01/06/2025,Tarde,20,Ana Maria,9,2500,0,
+01/06/2025,Noite,1,Heineken,9,2500,0,
+01/06/2025,Noite,2,Hambúrguer,6,2500,15,Troca de ferramental
+01/06/2025,Noite,3,Heineken,10,2500,0,
+01/06/2025,Noite,4,Sadia Pizza,10,2500,0,
+01/06/2025,Noite,5,Ana Maria,7,2500,37,Troca de ferramental
+01/06/2025,Noite,6,Bombom,9,2500,0,
+01/06/2025,Noite,7,Bombom,10,2500,0,
+01/06/2025,Noite,8,Ana Maria,7,2500,24,Troca de ferramental
+01/06/2025,Noite,9,Heineken,10,2500,0,
+01/06/2025,Noite,10,Ana Maria,7,2500,13,Troca de ferramental
+01/06/2025,Noite,11,Heineken,7,2500,25,Manutenção
+01/06/2025,Noite,12,Sadia Pizza,8,2500,40,Troca de ferramental
+01/06/2025,Noite,13,Oreo,6,2500,37,Manutenção
+01/06/2025,Noite,14,Oreo,9,2500,0,
+01/06/2025,Noite,15,Heineken,10,2500,0,
+01/06/2025,Noite,16,Bombom,7,2500,31,Troca de ferramental
+01/06/2025,Noite,17,Sadia Pizza,8,2500,0,
+01/06/2025,Noite,18,Sadia Pizza,8,2500,39,Troca de ferramental
+01/06/2025,Noite,19,Oreo,9,2500,44,Troca de ferramental
+01/06/2025,Noite,20,Sadia Pizza,8,2500,0,
+02/06/2025,Manhã,1,Oreo,8,2500,0,
+02/06/2025,Manhã,2,Heineken,8,2500,0,
+02/06/2025,Manhã,3,Oreo,9,2500,0,
+02/06/2025,Manhã,4,Oreo,9,2500,0,
+02/06/2025,Manhã,5,Bombom,10,2500,0,
+02/06/2025,Manhã,6,Oreo,7,2500,23,Troca de ferramental
+02/06/2025,Manhã,7,Bombom,8,2500,40,Ajuste de máquina
+02/06/2025,Manhã,8,Heineken,9,2500,21,Troca de ferramental
+02/06/2025,Manhã,9,Bombom,8,2500,0,
+02/06/2025,Manhã,10,Ana Maria,8,2500,0,
+02/06/2025,Manhã,11,Heineken,8,2500,43,Manutenção
+02/06/2025,Manhã,12,Sadia Pizza,10,2500,0,
+02/06/2025,Manhã,13,Sadia Pizza,9,2500,0,
+02/06/2025,Manhã,14,Bombom,9,2500,30,Troca de ferramental
+02/06/2025,Manhã,15,Oreo,10,2500,0,
+02/06/2025,Manhã,16,Heineken,8,2500,0,
+02/06/2025,Manhã,17,Ana Maria,8,2500,32,Troca de ferramental
+02/06/2025,Manhã,18,Hambúrguer,7,2500,44,Ajuste de máquina
+02/06/2025,Manhã,19,Ana Maria,10,2500,0,
+02/06/2025,Manhã,20,Bombom,8,2500,16,Troca de ferramental
+02/06/2025,Tarde,1,Heineken,8,2500,0,
+02/06/2025,Tarde,2,Sadia Pizza,7,2500,23,Ajuste de máquina
+02/06/2025,Tarde,3,Sadia Pizza,10,2500,0,
+02/06/2025,Tarde,4,Hambúrguer,10,2500,0,
+02/06/2025,Tarde,5,Heineken,8,2500,0,
+02/06/2025,Tarde,6,Hambúrguer,6,2500,18,Ajuste de máquina
+02/06/2025,Tarde,7,Sadia Pizza,10,2500,0,
+02/06/2025,Tarde,8,Bombom,9,2500,0,
+02/06/2025,Tarde,9,Heineken,8,2500,0,
+02/06/2025,Tarde,10,Bombom,8,2500,0,
+02/06/2025,Tarde,11,Hambúrguer,10,2500,0,
+02/06/2025,Tarde,12,Oreo,6,2500,33,Troca de ferramental
+02/06/2025,Tarde,13,Sadia Pizza,8,2500,16,Manutenção
+02/06/2025,Tarde,14,Ana Maria,9,2500,25,Troca de ferramental
+02/06/2025,Tarde,15,Oreo,7,2500,31,Manutenção
+02/06/2025,Tarde,16,Hambúrguer,8,2500,0,
+02/06/2025,Tarde,17,Heineken,9,2500,0,
+02/06/2025,Tarde,18,Oreo,6,2500,39,Manutenção
+02/06/2025,Tarde,19,Sadia Pizza,6,2500,22,Manutenção
+02/06/2025,Tarde,20,Hambúrguer,8,2500,0,
+02/06/2025,Noite,1,Hambúrguer,9,2500,0,
+02/06/2025,Noite,2,Oreo,10,2500,0,
+02/06/2025,Noite,3,Ana Maria,9,2500,0,
+02/06/2025,Noite,4,Heineken,8,2500,26,Troca de ferramental
+02/06/2025,Noite,5,Ana Maria,9,2500,0,
+02/06/2025,Noite,6,Hambúrguer,9,2500,0,
+02/06/2025,Noite,7,Ana Maria,8,2500,0,
+02/06/2025,Noite,8,Ana Maria,7,2500,37,Troca de ferramental
+02/06/2025,Noite,9,Hambúrguer,7,2500,31,Ajuste de máquina
+02/06/2025,Noite,10,Bombom,8,2500,0,
+02/06/2025,Noite,11,Hambúrguer,10,2500,0,
+02/06/2025,Noite,12,Oreo,9,2500,0,
+02/06/2025,Noite,13,Hambúrguer,8,2500,36,Ajuste de máquina
+02/06/2025,Noite,14,Bombom,10,2500,0,
+02/06/2025,Noite,15,Ana Maria,10,2500,0,
+02/06/2025,Noite,16,Ana Maria,8,2500,0,
+02/06/2025,Noite,17,Sadia Pizza,9,2500,0,
+02/06/2025,Noite,18,Ana Maria,10,2500,0,
+02/06/2025,Noite,19,Oreo,9,2500,0,
+02/06/2025,Noite,20,Ana Maria,9,2500,0,
+03/06/2025,Manhã,1,Bombom,8,2500,0,
+03/06/2025,Manhã,2,Hambúrguer,10,2500,0,
+03/06/2025,Manhã,3,Ana Maria,7,2500,25,Ajuste de máquina
+03/06/2025,Manhã,4,Sadia Pizza,6,2500,12,Troca de ferramental
+03/06/2025,Manhã,5,Ana Maria,8,2500,0,
+03/06/2025,Manhã,6,Bombom,8,2500,34,Manutenção
+03/06/2025,Manhã,7,Sadia Pizza,8,2500,0,
+03/06/2025,Manhã,8,Heineken,8,2500,0,
+03/06/2025,Manhã,9,Sadia Pizza,8,2500,0,
+03/06/2025,Manhã,10,Bombom,10,2500,0,
+03/06/2025,Manhã,11,Ana Maria,8,2500,0,
+03/06/2025,Manhã,12,Heineken,7,2500,39,Ajuste de máquina
+03/06/2025,Manhã,13,Oreo,10,2500,0,
+03/06/2025,Manhã,14,Ana Maria,9,2500,0,
+03/06/2025,Manhã,15,Ana Maria,9,2500,0,
+03/06/2025,Manhã,16,Bombom,9,2500,0,
+03/06/2025,Manhã,17,Sadia Pizza,9,2500,43,Manutenção
+03/06/2025,Manhã,18,Hambúrguer,7,2500,28,Troca de ferramental
+03/06/2025,Manhã,19,Hambúrguer,9,2500,0,
+03/06/2025,Manhã,20,Heineken,7,2500,34,Ajuste de máquina
+03/06/2025,Tarde,1,Bombom,6,2500,36,Manutenção
+03/06/2025,Tarde,2,Oreo,7,2500,36,Manutenção
+03/06/2025,Tarde,3,Ana Maria,9,2500,0,
+03/06/2025,Tarde,4,Hambúrguer,9,2500,0,
+03/06/2025,Tarde,5,Oreo,10,2500,0,
+03/06/2025,Tarde,6,Ana Maria,10,2500,0,
+03/06/2025,Tarde,7,Oreo,6,2500,41,Troca de ferramental
+03/06/2025,Tarde,8,Hambúrguer,10,2500,0,
+03/06/2025,Tarde,9,Oreo,9,2500,39,Troca de ferramental
+03/06/2025,Tarde,10,Oreo,10,2500,0,
+03/06/2025,Tarde,11,Heineken,8,2500,0,
+03/06/2025,Tarde,12,Sadia Pizza,7,2500,26,Manutenção
+03/06/2025,Tarde,13,Sadia Pizza,9,2500,0,
+03/06/2025,Tarde,14,Oreo,9,2500,0,
+03/06/2025,Tarde,15,Oreo,9,2500,0,
+03/06/2025,Tarde,16,Oreo,8,2500,0,
+03/06/2025,Tarde,17,Heineken,8,2500,14,Ajuste de máquina
+03/06/2025,Tarde,18,Heineken,7,2500,11,Ajuste de máquina
+03/06/2025,Tarde,19,Sadia Pizza,8,2500,0,
+03/06/2025,Tarde,20,Heineken,10,2500,0,
+03/06/2025,Noite,1,Oreo,9,2500,33,Troca de ferramental
+03/06/2025,Noite,2,Sadia Pizza,7,2500,11,Manutenção
+03/06/2025,Noite,3,Oreo,8,2500,25,Troca de ferramental
+03/06/2025,Noite,4,Bombom,10,2500,0,
+03/06/2025,Noite,5,Ana Maria,8,2500,0,
+03/06/2025,Noite,6,Oreo,10,2500,0,
+03/06/2025,Noite,7,Ana Maria,10,2500,0,
+03/06/2025,Noite,8,Oreo,7,2500,33,Ajuste de máquina
+03/06/2025,Noite,9,Bombom,8,2500,0,
+03/06/2025,Noite,10,Bombom,10,2500,0,
+03/06/2025,Noite,11,Hambúrguer,10,2500,0,
+03/06/2025,Noite,12,Ana Maria,9,2500,0,
+03/06/2025,Noite,13,Bombom,8,2500,25,Troca de ferramental
+03/06/2025,Noite,14,Oreo,8,2500,0,
+03/06/2025,Noite,15,Ana Maria,10,2500,0,
+03/06/2025,Noite,16,Hambúrguer,8,2500,0,
+03/06/2025,Noite,17,Hambúrguer,8,2500,0,
+03/06/2025,Noite,18,Hambúrguer,9,2500,0,
+03/06/2025,Noite,19,Ana Maria,10,2500,0,
+03/06/2025,Noite,20,Ana Maria,8,2500,0,
+04/06/2025,Manhã,1,Sadia Pizza,7,2500,36,Manutenção
+04/06/2025,Manhã,2,Bombom,9,2500,0,
+04/06/2025,Manhã,3,Oreo,9,2500,0,
+04/06/2025,Manhã,4,Heineken,7,2500,25,Manutenção
+04/06/2025,Manhã,5,Oreo,10,2500,0,
+04/06/2025,Manhã,6,Oreo,10,2500,0,
+04/06/2025,Manhã,7,Hambúrguer,10,2500,0,
+04/06/2025,Manhã,8,Hambúrguer,8,2500,22,Manutenção
+04/06/2025,Manhã,9,Bombom,10,2500,0,
+04/06/2025,Manhã,10,Bombom,6,2500,40,Manutenção
+04/06/2025,Manhã,11,Heineken,6,2500,33,Troca de ferramental
+04/06/2025,Manhã,12,Heineken,10,2500,0,
+04/06/2025,Manhã,13,Hambúrguer,8,2500,0,
+04/06/2025,Manhã,14,Ana Maria,9,2500,0,
+04/06/2025,Manhã,15,Sadia Pizza,10,2500,0,
+04/06/2025,Manhã,16,Oreo,8,2500,0,
+04/06/2025,Manhã,17,Ana Maria,9,2500,0,
+04/06/2025,Manhã,18,Oreo,7,2500,13,Manutenção
+04/06/2025,Manhã,19,Heineken,8,2500,0,
+04/06/2025,Manhã,20,Heineken,10,2500,0,
+04/06/2025,Tarde,1,Heineken,7,2500,29,Troca de ferramental
+04/06/2025,Tarde,2,Heineken,10,2500,0,
+04/06/2025,Tarde,3,Ana Maria,10,2500,0,
+04/06/2025,Tarde,4,Sadia Pizza,10,2500,0,
+04/06/2025,Tarde,5,Oreo,9,2500,0,
+04/06/2025,Tarde,6,Oreo,9,2500,0,
+04/06/2025,Tarde,7,Heineken,10,2500,0,
+04/06/2025,Tarde,8,Heineken,8,2500,0,
+04/06/2025,Tarde,9,Hambúrguer,9,2500,25,Troca de ferramental
+04/06/2025,Tarde,10,Sadia Pizza,8,2500,0,
+04/06/2025,Tarde,11,Bombom,10,2500,0,
+04/06/2025,Tarde,12,Heineken,6,2500,28,Ajuste de máquina
+04/06/2025,Tarde,13,Heineken,9,2500,26,Ajuste de máquina
+04/06/2025,Tarde,14,Oreo,8,2500,0,
+04/06/2025,Tarde,15,Bombom,8,2500,0,
+04/06/2025,Tarde,16,Sadia Pizza,6,2500,29,Ajuste de máquina
+04/06/2025,Tarde,17,Oreo,8,2500,0,
+04/06/2025,Tarde,18,Hambúrguer,10,2500,0,
+04/06/2025,Tarde,19,Hambúrguer,10,2500,0,
+04/06/2025,Tarde,20,Oreo,8,2500,0,
+04/06/2025,Noite,1,Oreo,10,2500,0,
+04/06/2025,Noite,2,Hambúrguer,6,2500,11,Ajuste de máquina
+04/06/2025,Noite,3,Ana Maria,8,2500,0,
+04/06/2025,Noite,4,Sadia Pizza,9,2500,0,
+04/06/2025,Noite,5,Oreo,7,2500,37,Ajuste de máquina
+04/06/2025,Noite,6,Heineken,9,2500,0,
+04/06/2025,Noite,7,Hambúrguer,9,2500,0,
+04/06/2025,Noite,8,Sadia Pizza,9,2500,0,
+04/06/2025,Noite,9,Oreo,9,2500,0,
+04/06/2025,Noite,10,Oreo,8,2500,15,Manutenção
+04/06/2025,Noite,11,Hambúrguer,8,2500,0,
+04/06/2025,Noite,12,Oreo,10,2500,0,
+04/06/2025,Noite,13,Heineken,10,2500,0,
+04/06/2025,Noite,14,Oreo,7,2500,43,Manutenção
+04/06/2025,Noite,15,Bombom,9,2500,0,
+04/06/2025,Noite,16,Sadia Pizza,9,2500,0,
+04/06/2025,Noite,17,Hambúrguer,9,2500,0,
+04/06/2025,Noite,18,Oreo,7,2500,25,Ajuste de máquina
+04/06/2025,Noite,19,Hambúrguer,9,2500,36,Troca de ferramental
+04/06/2025,Noite,20,Heineken,9,2500,0,
+05/06/2025,Manhã,1,Bombom,8,2500,0,
+05/06/2025,Manhã,2,Bombom,9,2500,0,
+05/06/2025,Manhã,3,Hambúrguer,9,2500,0,
+05/06/2025,Manhã,4,Oreo,8,2500,0,
+05/06/2025,Manhã,5,Sadia Pizza,8,2500,42,Ajuste de máquina
+05/06/2025,Manhã,6,Heineken,9,2500,0,
+05/06/2025,Manhã,7,Oreo,9,2500,0,
+05/06/2025,Manhã,8,Ana Maria,9,2500,0,
+05/06/2025,Manhã,9,Hambúrguer,8,2500,41,Troca de ferramental
+05/06/2025,Manhã,10,Ana Maria,9,2500,0,
+05/06/2025,Manhã,11,Ana Maria,10,2500,0,
+05/06/2025,Manhã,12,Hambúrguer,8,2500,0,
+05/06/2025,Manhã,13,Sadia Pizza,10,2500,0,
+05/06/2025,Manhã,14,Oreo,8,2500,0,
+05/06/2025,Manhã,15,Oreo,10,2500,0,
+05/06/2025,Manhã,16,Oreo,9,2500,0,
+05/06/2025,Manhã,17,Bombom,8,2500,0,
+05/06/2025,Manhã,18,Heineken,8,2500,0,
+05/06/2025,Manhã,19,Ana Maria,9,2500,0,
+05/06/2025,Manhã,20,Oreo,8,2500,0,
+05/06/2025,Tarde,1,Oreo,8,2500,0,
+05/06/2025,Tarde,2,Oreo,10,2500,0,
+05/06/2025,Tarde,3,Heineken,9,2500,0,
+05/06/2025,Tarde,4,Hambúrguer,9,2500,0,
+05/06/2025,Tarde,5,Oreo,8,2500,31,Ajuste de máquina
+05/06/2025,Tarde,6,Hambúrguer,10,2500,0,
+05/06/2025,Tarde,7,Oreo,8,2500,14,Troca de ferramental
+05/06/2025,Tarde,8,Sadia Pizza,9,2500,16,Ajuste de máquina
+05/06/2025,Tarde,9,Oreo,8,2500,0,
+05/06/2025,Tarde,10,Heineken,8,2500,0,
+05/06/2025,Tarde,11,Heineken,9,2500,0,
+05/06/2025,Tarde,12,Oreo,7,2500,36,Ajuste de máquina
+05/06/2025,Tarde,13,Sadia Pizza,7,2500,34,Ajuste de máquina
+05/06/2025,Tarde,14,Oreo,8,2500,39,Ajuste de máquina
+05/06/2025,Tarde,15,Oreo,9,2500,0,
+05/06/2025,Tarde,16,Oreo,9,2500,0,
+05/06/2025,Tarde,17,Sadia Pizza,8,2500,0,
+05/06/2025,Tarde,18,Hambúrguer,8,2500,37,Ajuste de máquina
+05/06/2025,Tarde,19,Oreo,8,2500,34,Manutenção
+05/06/2025,Tarde,20,Sadia Pizza,9,2500,0,
+05/06/2025,Noite,1,Ana Maria,9,2500,0,
+05/06/2025,Noite,2,Hambúrguer,8,2500,0,
+05/06/2025,Noite,3,Bombom,7,2500,13,Ajuste de máquina
+05/06/2025,Noite,4,Hambúrguer,8,2500,0,
+05/06/2025,Noite,5,Hambúrguer,8,2500,0,
+05/06/2025,Noite,6,Ana Maria,9,2500,0,
+05/06/2025,Noite,7,Bombom,10,2500,0,
+05/06/2025,Noite,8,Sadia Pizza,8,2500,12,Manutenção
+05/06/2025,Noite,9,Heineken,10,2500,0,
+05/06/2025,Noite,10,Sadia Pizza,8,2500,0,
+05/06/2025,Noite,11,Hambúrguer,10,2500,0,
+05/06/2025,Noite,12,Sadia Pizza,8,2500,0,
+05/06/2025,Noite,13,Hambúrguer,10,2500,0,
+05/06/2025,Noite,14,Hambúrguer,6,2500,40,Manutenção
+05/06/2025,Noite,15,Heineken,9,2500,0,
+05/06/2025,Noite,16,Sadia Pizza,8,2500,0,
+05/06/2025,Noite,17,Bombom,10,2500,0,
+05/06/2025,Noite,18,Ana Maria,7,2500,35,Troca de ferramental
+05/06/2025,Noite,19,Ana Maria,8,2500,0,
+05/06/2025,Noite,20,Bombom,10,2500,0,
+06/06/2025,Manhã,1,Ana Maria,9,2500,0,
+06/06/2025,Manhã,2,Hambúrguer,8,2500,0,
+06/06/2025,Manhã,3,Oreo,8,2500,0,
+06/06/2025,Manhã,4,Ana Maria,9,2500,0,
+06/06/2025,Manhã,5,Sadia Pizza,8,2500,39,Ajuste de máquina
+06/06/2025,Manhã,6,Bombom,7,2500,12,Troca de ferramental
+06/06/2025,Manhã,7,Oreo,6,2500,44,Troca de ferramental
+06/06/2025,Manhã,8,Oreo,9,2500,0,
+06/06/2025,Manhã,9,Bombom,10,2500,0,
+06/06/2025,Manhã,10,Oreo,10,2500,0,
+06/06/2025,Manhã,11,Sadia Pizza,9,2500,0,
+06/06/2025,Manhã,12,Oreo,10,2500,0,
+06/06/2025,Manhã,13,Hambúrguer,8,2500,0,
+06/06/2025,Manhã,14,Sadia Pizza,9,2500,0,
+06/06/2025,Manhã,15,Sadia Pizza,7,2500,33,Ajuste de máquina
+06/06/2025,Manhã,16,Heineken,8,2500,17,Manutenção
+06/06/2025,Manhã,17,Bombom,8,2500,0,
+06/06/2025,Manhã,18,Ana Maria,7,2500,31,Troca de ferramental
+06/06/2025,Manhã,19,Ana Maria,7,2500,45,Troca de ferramental
+06/06/2025,Manhã,20,Sadia Pizza,9,2500,0,
+06/06/2025,Tarde,1,Ana Maria,6,2500,19,Troca de ferramental
+06/06/2025,Tarde,2,Sadia Pizza,8,2500,0,
+06/06/2025,Tarde,3,Heineken,6,2500,25,Ajuste de máquina
+06/06/2025,Tarde,4,Heineken,6,2500,18,Ajuste de máquina
+06/06/2025,Tarde,5,Ana Maria,8,2500,0,
+06/06/2025,Tarde,6,Oreo,9,2500,0,
+06/06/2025,Tarde,7,Ana Maria,9,2500,42,Troca de ferramental
+06/06/2025,Tarde,8,Bombom,10,2500,0,
+06/06/2025,Tarde,9,Oreo,10,2500,0,
+06/06/2025,Tarde,10,Heineken,9,2500,0,
+06/06/2025,Tarde,11,Oreo,9,2500,38,Troca de ferramental
+06/06/2025,Tarde,12,Hambúrguer,8,2500,18,Manutenção
+06/06/2025,Tarde,13,Oreo,10,2500,0,
+06/06/2025,Tarde,14,Oreo,10,2500,0,
+06/06/2025,Tarde,15,Heineken,9,2500,45,Ajuste de máquina
+06/06/2025,Tarde,16,Oreo,9,2500,0,
+06/06/2025,Tarde,17,Oreo,9,2500,0,
+06/06/2025,Tarde,18,Oreo,9,2500,0,
+06/06/2025,Tarde,19,Hambúrguer,9,2500,0,
+06/06/2025,Tarde,20,Hambúrguer,9,2500,0,
+06/06/2025,Noite,1,Bombom,7,2500,15,Troca de ferramental
+06/06/2025,Noite,2,Heineken,10,2500,0,
+06/06/2025,Noite,3,Sadia Pizza,8,2500,45,Ajuste de máquina
+06/06/2025,Noite,4,Bombom,8,2500,0,
+06/06/2025,Noite,5,Bombom,9,2500,0,
+06/06/2025,Noite,6,Bombom,8,2500,0,
+06/06/2025,Noite,7,Ana Maria,9,2500,0,
+06/06/2025,Noite,8,Ana Maria,9,2500,40,Troca de ferramental
+06/06/2025,Noite,9,Hambúrguer,10,2500,0,
+06/06/2025,Noite,10,Hambúrguer,9,2500,37,Ajuste de máquina
+06/06/2025,Noite,11,Ana Maria,10,2500,0,
+06/06/2025,Noite,12,Hambúrguer,6,2500,29,Manutenção
+06/06/2025,Noite,13,Heineken,8,2500,0,
+06/06/2025,Noite,14,Ana Maria,10,2500,0,
+06/06/2025,Noite,15,Sadia Pizza,10,2500,0,
+06/06/2025,Noite,16,Heineken,8,2500,0,
+06/06/2025,Noite,17,Sadia Pizza,9,2500,0,
+06/06/2025,Noite,18,Hambúrguer,8,2500,0,
+06/06/2025,Noite,19,Bombom,9,2500,0,
+06/06/2025,Noite,20,Ana Maria,9,2500,13,Troca de ferramental
+07/06/2025,Manhã,1,Ana Maria,8,2500,0,
+07/06/2025,Manhã,2,Hambúrguer,9,2500,0,
+07/06/2025,Manhã,3,Oreo,10,2500,0,
+07/06/2025,Manhã,4,Hambúrguer,8,2500,0,
+07/06/2025,Manhã,5,Heineken,9,2500,0,
+07/06/2025,Manhã,6,Hambúrguer,10,2500,0,
+07/06/2025,Manhã,7,Oreo,10,2500,0,
+07/06/2025,Manhã,8,Heineken,8,2500,0,
+07/06/2025,Manhã,9,Ana Maria,7,2500,29,Troca de ferramental
+07/06/2025,Manhã,10,Hambúrguer,9,2500,0,
+07/06/2025,Manhã,11,Heineken,9,2500,0,
+07/06/2025,Manhã,12,Sadia Pizza,8,2500,0,
+07/06/2025,Manhã,13,Bombom,8,2500,0,
+07/06/2025,Manhã,14,Bombom,8,2500,12,Manutenção
+07/06/2025,Manhã,15,Oreo,8,2500,0,
+07/06/2025,Manhã,16,Ana Maria,9,2500,0,
+07/06/2025,Manhã,17,Bombom,10,2500,0,
+07/06/2025,Manhã,18,Heineken,7,2500,30,Troca de ferramental
+07/06/2025,Manhã,19,Bombom,7,2500,16,Troca de ferramental
+07/06/2025,Manhã,20,Ana Maria,9,2500,0,
+07/06/2025,Tarde,1,Oreo,9,2500,0,
+07/06/2025,Tarde,2,Sadia Pizza,9,2500,0,
+07/06/2025,Tarde,3,Heineken,10,2500,0,
+07/06/2025,Tarde,4,Ana Maria,9,2500,32,Manutenção
+07/06/2025,Tarde,5,Sadia Pizza,7,2500,22,Troca de ferramental
+07/06/2025,Tarde,6,Bombom,6,2500,41,Manutenção
+07/06/2025,Tarde,7,Bombom,10,2500,0,
+07/06/2025,Tarde,8,Ana Maria,9,2500,0,
+07/06/2025,Tarde,9,Bombom,7,2500,14,Manutenção
+07/06/2025,Tarde,10,Bombom,9,2500,0,
+07/06/2025,Tarde,11,Ana Maria,8,2500,0,
+07/06/2025,Tarde,12,Heineken,9,2500,0,
+07/06/2025,Tarde,13,Heineken,8,2500,0,
+07/06/2025,Tarde,14,Hambúrguer,8,2500,0,
+07/06/2025,Tarde,15,Heineken,10,2500,0,
+07/06/2025,Tarde,16,Oreo,9,2500,0,
+07/06/2025,Tarde,17,Bombom,8,2500,0,
+07/06/2025,Tarde,18,Ana Maria,9,2500,40,Ajuste de máquina
+07/06/2025,Tarde,19,Heineken,8,2500,31,Ajuste de máquina
+07/06/2025,Tarde,20,Ana Maria,8,2500,25,Ajuste de máquina
+07/06/2025,Noite,1,Oreo,10,2500,0,
+07/06/2025,Noite,2,Sadia Pizza,9,2500,0,
+07/06/2025,Noite,3,Hambúrguer,9,2500,0,
+07/06/2025,Noite,4,Hambúrguer,10,2500,0,
+07/06/2025,Noite,5,Bombom,10,2500,0,
+07/06/2025,Noite,6,Hambúrguer,8,2500,0,
+07/06/2025,Noite,7,Oreo,8,2500,19,Manutenção
+07/06/2025,Noite,8,Ana Maria,8,2500,32,Manutenção
+07/06/2025,Noite,9,Sadia Pizza,10,2500,0,
+07/06/2025,Noite,10,Heineken,9,2500,0,
+07/06/2025,Noite,11,Bombom,9,2500,0,
+07/06/2025,Noite,12,Bombom,10,2500,0,
+07/06/2025,Noite,13,Bombom,10,2500,0,
+07/06/2025,Noite,14,Heineken,10,2500,0,
+07/06/2025,Noite,15,Ana Maria,8,2500,29,Troca de ferramental
+07/06/2025,Noite,16,Hambúrguer,8,2500,18,Troca de ferramental
+07/06/2025,Noite,17,Hambúrguer,8,2500,0,
+07/06/2025,Noite,18,Ana Maria,10,2500,0,
+07/06/2025,Noite,19,Heineken,10,2500,0,
+07/06/2025,Noite,20,Ana Maria,8,2500,0,
